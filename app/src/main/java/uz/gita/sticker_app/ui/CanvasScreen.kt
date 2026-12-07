@@ -73,6 +73,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.nativeCanvas
@@ -237,9 +238,12 @@ private fun DrawArea(vm: CanvasViewModel, s: CanvasUi, width: androidx.compose.u
         if (s.symmetry > 1) Canvas(Modifier.size(width, width * (Drawing.H / Drawing.W)).graphicsLayer { scaleX = zoom; scaleY = zoom; translationX = pan.x; translationY = pan.y; clip = true }) {
             // Faint guides so the symmetry centre is visible.
             val c = Offset(size.width / 2, size.height / 2)
-            repeat(s.symmetry) { k ->
-                val a = Math.toRadians(360.0 / s.symmetry * k - 90)
-                drawLine(Cobalt.copy(alpha = 0.25f), c, c + Offset((kotlin.math.cos(a) * size.height).toFloat(), (kotlin.math.sin(a) * size.height).toFloat()), 2f)
+            // The layer clip alone lets the lines spill past the paper, so clip the drawing too.
+            clipRect {
+                repeat(s.symmetry) { k ->
+                    val a = Math.toRadians(360.0 / s.symmetry * k - 90)
+                    drawLine(Cobalt.copy(alpha = 0.25f), c, c + Offset((kotlin.math.cos(a) * size.height).toFloat(), (kotlin.math.sin(a) * size.height).toFloat()), 2f)
+                }
             }
         }
     }
