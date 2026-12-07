@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GDRAW</string>
+    <string name="tagline">Sketch, paint, share</string>
+    <string name="new_drawing">New drawing</string>
+    <string name="my_drawings">My drawings: %d</string>
+    <string name="empty">No drawings yet. Pick a paper above!</string>
+    <string name="p_white">White</string>
+    <string name="p_cream">Cream</string>
+    <string name="p_grid">Grid</string>
+    <string name="p_dots">Dots</string>
+    <string name="p_lined">Lined</string>
+    <string name="p_dark">Dark</string>
+    <string name="p_photo">On photo</string>
+    <string name="t_pen">Pen</string>
+    <string name="t_marker">Marker</string>
+    <string name="t_neon">Neon</string>
+    <string name="t_spray">Spray</string>
+    <string name="t_eraser">Eraser</string>
+    <string name="t_line">Line</string>
+    <string name="t_arrow">Arrow</string>
+    <string name="t_rect">Box</string>
+    <string name="t_oval">Oval</string>
+    <string name="paper">Paper</string>
+    <string name="clear_q">Clear everything?</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_q">Delete this drawing?</string>
+    <string name="delete">Delete</string>
+    <string name="pick_color">Pick a colour</string>
+    <string name="hue">Hue</string>
+    <string name="saturation">Saturation</string>
+    <string name="brightness">Brightness</string>
+    <string name="done">Done</string>
+    <string name="saved">Saved to gallery</string>
+    <string name="save_failed">Could not save</string>
+</resources>

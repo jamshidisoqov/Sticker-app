@@ -1,26 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">GDRAW</string>
-    <string name="app_actor">Powered by Jamshid Isoqov</string>
-    <string name="skip">Skip</string>
-    <string name="get_started">Get started</string>
-    <string name="recent_files">Recent files</string>
-    <string name="camera">Camera</string>
-    <string name="gallery">Gallery</string>
-    <string name="draw">Draw</string>
-    <string-array name="intro_array">
-        <item>Tap the icons to edit photos or draw something on a canvas</item>
-        <item>Select tools and start drawing </item>
-        <item>Save and share</item>
-    </string-array>
-    <string name="try_check">Try check</string>
-    <string name="permission_denied">Permission denied</string>
-    <string name="crop">Crop</string>
-    <string name="line">Line</string>
-    <string name="text">Text</string>
-    <string name="pencil">Pencil</string>
-    <string name="eraser">Eraser</string>
-    <string name="arrow">Arrow</string>
-    <string name="circle">Circle</string>
-    <string name="square">Square</string>
-    <string name="icons">Icons</string>
+    <string name="tagline">Chizing, bo\'yang, ulashing</string>
+    <string name="new_drawing">Yangi chizma</string>
+    <string name="my_drawings">Chizmalarim: %d</string>
+    <string name="empty">Hali chizma yo\'q. Yuqoridan qog\'oz tanlang!</string>
+    <string name="p_white">Oq</string>
+    <string name="p_cream">Krem</string>
+    <string name="p_grid">Katak</string>
+    <string name="p_dots">Nuqta</string>
+    <string name="p_lined">Chiziqli</string>
+    <string name="p_dark">Qora</string>
+    <string name="p_photo">Rasm ustiga</string>
+    <string name="t_pen">Ruchka</string>
+    <string name="t_marker">Marker</string>
+    <string name="t_neon">Neon</string>
+    <string name="t_spray">Sprey</string>
+    <string name="t_eraser">O\'chirg\'ich</string>
+    <string name="t_line">Chiziq</string>
+    <string name="t_arrow">Strelka</string>
+    <string name="t_rect">To\'rtburchak</string>
+    <string name="t_oval">Oval</string>
+    <string name="paper">Qog\'oz</string>
+    <string name="clear_q">Hammasi tozalansinmi?</string>
+    <string name="clear">Tozalash</string>
+    <string name="cancel">Bekor</string>
+    <string name="delete_q">Chizma o\'chirilsinmi?</string>
+    <string name="delete">O\'chirish</string>
+    <string name="pick_color">Rang tanlash</string>
+    <string name="hue">Rang</string>
+    <string name="saturation">To\'yinganlik</string>
+    <string name="brightness">Yorqinlik</string>
+    <string name="done">Tayyor</string>
+    <string name="saved">Galereyaga saqlandi</string>
+    <string name="save_failed">Saqlab bo\'lmadi</string>
 </resources>

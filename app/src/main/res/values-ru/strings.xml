@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GDRAW</string>
+    <string name="tagline">Рисуйте, раскрашивайте, делитесь</string>
+    <string name="new_drawing">Новый рисунок</string>
+    <string name="my_drawings">Мои рисунки: %d</string>
+    <string name="empty">Рисунков пока нет. Выберите бумагу выше!</string>
+    <string name="p_white">Белая</string>
+    <string name="p_cream">Кремовая</string>
+    <string name="p_grid">Клетка</string>
+    <string name="p_dots">Точки</string>
+    <string name="p_lined">Линейка</string>
+    <string name="p_dark">Тёмная</string>
+    <string name="p_photo">На фото</string>
+    <string name="t_pen">Ручка</string>
+    <string name="t_marker">Маркер</string>
+    <string name="t_neon">Неон</string>
+    <string name="t_spray">Спрей</string>
+    <string name="t_eraser">Ластик</string>
+    <string name="t_line">Линия</string>
+    <string name="t_arrow">Стрелка</string>
+    <string name="t_rect">Прямоуг.</string>
+    <string name="t_oval">Овал</string>
+    <string name="paper">Бумага</string>
+    <string name="clear_q">Очистить всё?</string>
+    <string name="clear">Очистить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete_q">Удалить рисунок?</string>
+    <string name="delete">Удалить</string>
+    <string name="pick_color">Выбор цвета</string>
+    <string name="hue">Тон</string>
+    <string name="saturation">Насыщенность</string>
+    <string name="brightness">Яркость</string>
+    <string name="done">Готово</string>
+    <string name="saved">Сохранено в галерею</string>
+    <string name="save_failed">Не удалось сохранить</string>
+</resources>
